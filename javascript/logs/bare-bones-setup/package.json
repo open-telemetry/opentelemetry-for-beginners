@@ -12,7 +12,7 @@
   "description": "",
   "dependencies": {
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/auto-instrumentations-node": "^0.83.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.84.0",
     "@opentelemetry/exporter-logs-otlp-grpc": "^0.301.1",
     "@opentelemetry/exporter-metrics-otlp-grpc": "^0.301.1",
     "@opentelemetry/exporter-trace-otlp-grpc": "^0.301.1",
